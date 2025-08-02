@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main {
+            border: 2px solid black;
+            padding: 10px 10px;
+        }
+        .main_css {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: brown;
+        }
+        .message {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <div id="main" class="main_css">
+        <p class="message">Hello! How are you?</p>
+        <p class="message">Message 1</p>
+        <p class="message">Message 2</p>
+        <p class="message">Message 3</p>
+        <p class="message">Message 4</p>
+        <p class="message">Message 5</p>
+        <p class="message">Message 6</p>
+        <p>Message 7</p>
+        <p>Message 8</p>
+        <p>Message 9</p>
+        <p>Message 10</p>
+    <script>
+        // Selecting a single element
+        const div = document.querySelector('#main');
+        console.log(`single element: ${div.textContent}`);
+
+        // Selecting multiple elements
+        const messages = document.querySelectorAll('.message');
+        messages.forEach((msg) => {
+            console.log(`multiple elements: ${msg.textContent}`)
+        });
+    </script>
+</body>
+</html>
